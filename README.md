@@ -16,7 +16,7 @@
   <img align="left" width="24px" src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png"  />
 </a>
 <a href="https://www.duolingo.com/profile/alphasingh.">
-  <img align="left" width="24px" src="https://design.duolingo.com/86230c9ad10d9f08b785.svg"  />
+  <img align="left" width="24px" src="https://github.com/homarr-labs/dashboard-icons/blob/main/svg/duolingo.svg"  />
 </a> 
 <a href="https://www.chess.com/member/alphasingh/">
   <img align="left" width="24px" src="https://images.chesscomfiles.com/uploads/v1/images_users/tiny_mce/SamCopeland/phpmeXx6V.png"  />
